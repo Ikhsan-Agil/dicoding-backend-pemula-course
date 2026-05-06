@@ -1,0 +1,15 @@
+{
+  "name": "dicoding-backend-pemula-course",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "learning dicoding backend pemula course on Node.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ikhsan Agil Kusuma",
+  "license": "ISC",
+  "dependencies": {
+    "lodash": "^4.18.1"
+  }
+}
