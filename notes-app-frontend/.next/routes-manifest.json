@@ -57,16 +57,16 @@
       "routeKeys": {
         "nxtPid": "nxtPid"
       },
-      "dataRouteRegex": "^/_next/data/B6JOtph594i6iMY2bGxDN/notes/([^/]+?)\\.json$",
-      "namedDataRouteRegex": "^/_next/data/B6JOtph594i6iMY2bGxDN/notes/(?<nxtPid>[^/]+?)\\.json$"
+      "dataRouteRegex": "^/_next/data/ETXEo90RXU_eMzekw\\-0Dj/notes/([^/]+?)\\.json$",
+      "namedDataRouteRegex": "^/_next/data/ETXEo90RXU_eMzekw\\-0Dj/notes/(?<nxtPid>[^/]+?)\\.json$"
     },
     {
       "page": "/notes/[id]/edit",
       "routeKeys": {
         "nxtPid": "nxtPid"
       },
-      "dataRouteRegex": "^/_next/data/B6JOtph594i6iMY2bGxDN/notes/([^/]+?)/edit\\.json$",
-      "namedDataRouteRegex": "^/_next/data/B6JOtph594i6iMY2bGxDN/notes/(?<nxtPid>[^/]+?)/edit\\.json$"
+      "dataRouteRegex": "^/_next/data/ETXEo90RXU_eMzekw\\-0Dj/notes/([^/]+?)/edit\\.json$",
+      "namedDataRouteRegex": "^/_next/data/ETXEo90RXU_eMzekw\\-0Dj/notes/(?<nxtPid>[^/]+?)/edit\\.json$"
     }
   ],
   "rsc": {

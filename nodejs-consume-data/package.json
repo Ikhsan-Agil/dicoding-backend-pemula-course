@@ -1,0 +1,13 @@
+{
+  "name": "nodejs-consume-data",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "SET PORT=3000 && node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
