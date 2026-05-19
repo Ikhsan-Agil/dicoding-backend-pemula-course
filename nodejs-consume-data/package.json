@@ -5,9 +5,14 @@
   "main": "server.js",
   "type": "module",
   "scripts": {
-    "start": "SET PORT=3000 && node server.js"
+    "start": "SET PORT=3000 && node server.js",
+    "start:order": "SET PORT=4000 && node order-service.js",
+    "start:user": "SET PORT=7000 && node user-service.js"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
 }
